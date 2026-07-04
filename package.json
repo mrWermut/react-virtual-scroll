@@ -1,0 +1,21 @@
+{
+  "name": "react-virtual-scroll-demo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "front",
+    "back"
+  ],
+  "scripts": {
+    "dev": "start \"back\" cmd /k \"npm run dev:back\" && start \"front\" cmd /k \"npm run dev:front\"",
+    "build": "npm run build -w back && npm run build -w front",
+    "dev:front": "npm run dev -w front",
+    "dev:back": "npm run dev -w back"
+  },
+  "devDependencies": {
+    "vite": "6.4.3"
+  },
+  "overrides": {
+    "vite": "6.4.3"
+  }
+}
